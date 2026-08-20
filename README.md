@@ -15,7 +15,7 @@ Almost everything for example:
 
 ### Whats not working?
 
-- Touchpad (work in progress, it determineds by system but dont working)
+- Touchpad (to make it work, disable the ACPI change that renames `Method(_CRS,0,S)` in `ETPD` to `XCRS`)
 - Wi-Fi (Atheros QCA9377)
 - Discrete video card (Nvidia MX150 no driver at this time)
 - Looks like sleep\hibernate is not working(
